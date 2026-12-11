@@ -6,6 +6,6 @@ description: Use Meld for agent responses that present results in a list or tabl
 # Workflow
 
 1. Run `meld skill`. Follow its instructions to write and render the report. Unless inconvenient, limit tables to three columns.
-2. Set html_path to the absolute path of the generated report. Run `terminal-browser open "$html_path" --split right`.
+2. Set html_path to the absolute path of the generated report. Run `rexweb open "file://$html_path" --split=right --focus=false`.
 3. Reply with one sentence summarizing the result and linking to the HTML. Do not repeat the report in chat.
 
