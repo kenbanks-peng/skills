@@ -36,16 +36,52 @@
         {
           "id": "arrow2",
           "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "center-text"
         }
       ],
       "updated": 1769755916717,
       "link": null,
+      "locked": false
+    },
+    {
+      "id": "center-text",
+      "type": "text",
+      "x": 522.0,
+      "y": 387.5,
+      "width": 156.0,
+      "height": 25.0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a1",
+      "roundness": null,
+      "seed": 3333333340,
+      "version": 3,
+      "versionNonce": 641024845,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1769755916717,
+      "link": null,
       "locked": false,
       "text": "Central Topic",
+      "originalText": "Central Topic",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "center",
+      "lineHeight": 1.25,
+      "autoResize": true
     },
     {
       "id": "branch1",
@@ -64,7 +100,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a1",
+      "index": "a2",
       "roundness": {
         "type": 3
       },
@@ -76,16 +112,52 @@
         {
           "id": "arrow1",
           "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "branch1-text"
         }
       ],
       "updated": 1769755912840,
       "link": null,
+      "locked": false
+    },
+    {
+      "id": "branch1-text",
+      "type": "text",
+      "x": 281.8,
+      "y": 178.75,
+      "width": 86.39999999999999,
+      "height": 22.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a3",
+      "roundness": null,
+      "seed": 3333333341,
+      "version": 2,
+      "versionNonce": 2040232045,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1769755912840,
+      "link": null,
       "locked": false,
       "text": "Branch 1",
+      "originalText": "Branch 1",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "branch1",
+      "lineHeight": 1.25,
+      "autoResize": true
     },
     {
       "id": "arrow1",
@@ -104,7 +176,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a2",
+      "index": "a4",
       "roundness": {
         "type": 2
       },
@@ -157,7 +229,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a3",
+      "index": "a5",
       "roundness": {
         "type": 3
       },
@@ -169,16 +241,52 @@
         {
           "id": "arrow2",
           "type": "arrow"
+        },
+        {
+          "type": "text",
+          "id": "branch2-text"
         }
       ],
       "updated": 1769755916716,
       "link": null,
+      "locked": false
+    },
+    {
+      "id": "branch2-text",
+      "type": "text",
+      "x": 781.8,
+      "y": 178.75,
+      "width": 86.39999999999999,
+      "height": 22.5,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a6",
+      "roundness": null,
+      "seed": 3333333343,
+      "version": 2,
+      "versionNonce": 1459929741,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1769755916716,
+      "link": null,
       "locked": false,
       "text": "Branch 2",
+      "originalText": "Branch 2",
       "fontSize": 18,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
-      "verticalAlign": "middle"
+      "verticalAlign": "middle",
+      "containerId": "branch2",
+      "lineHeight": 1.25,
+      "autoResize": true
     },
     {
       "id": "arrow2",
@@ -197,7 +305,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a4",
+      "index": "a7",
       "roundness": {
         "type": 2
       },

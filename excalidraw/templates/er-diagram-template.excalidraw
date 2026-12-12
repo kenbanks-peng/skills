@@ -60,7 +60,7 @@
       "locked": false,
       "text": "User",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top"
     },
@@ -92,8 +92,14 @@
       "link": null,
       "locked": false,
       "points": [
-        [0, 0],
-        [180, 0]
+        [
+          0,
+          0
+        ],
+        [
+          180,
+          0
+        ]
       ],
       "startBinding": null,
       "endBinding": null
@@ -127,7 +133,7 @@
       "locked": false,
       "text": "PK: user_id\nname\nemail\ncreated_at",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -188,7 +194,7 @@
       "locked": false,
       "text": "Order",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top"
     },
@@ -220,8 +226,14 @@
       "link": null,
       "locked": false,
       "points": [
-        [0, 0],
-        [180, 0]
+        [
+          0,
+          0
+        ],
+        [
+          180,
+          0
+        ]
       ],
       "startBinding": null,
       "endBinding": null
@@ -255,7 +267,7 @@
       "locked": false,
       "text": "PK: order_id\nFK: user_id\ntotal_amount\norder_date",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -287,8 +299,14 @@
       "link": null,
       "locked": false,
       "points": [
-        [0, 0],
-        [170, 0]
+        [
+          0,
+          0
+        ],
+        [
+          170,
+          0
+        ]
       ],
       "startBinding": null,
       "endBinding": null
@@ -322,7 +340,7 @@
       "locked": false,
       "text": "1",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -343,7 +361,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a10",
+      "index": "aA",
       "roundness": null,
       "seed": 5001001011,
       "version": 1,
@@ -355,7 +373,7 @@
       "locked": false,
       "text": "N",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -376,7 +394,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a11",
+      "index": "aB",
       "roundness": null,
       "seed": 5001001012,
       "version": 1,
@@ -388,7 +406,7 @@
       "locked": false,
       "text": "places",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top"
     },
@@ -409,7 +427,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a12",
+      "index": "aC",
       "roundness": null,
       "seed": 5001001013,
       "version": 1,
@@ -437,7 +455,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a13",
+      "index": "aD",
       "roundness": null,
       "seed": 5001001014,
       "version": 1,
@@ -449,7 +467,7 @@
       "locked": false,
       "text": "Product",
       "fontSize": 20,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top"
     },
@@ -470,7 +488,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a14",
+      "index": "aE",
       "roundness": null,
       "seed": 5001001015,
       "version": 1,
@@ -481,8 +499,14 @@
       "link": null,
       "locked": false,
       "points": [
-        [0, 0],
-        [180, 0]
+        [
+          0,
+          0
+        ],
+        [
+          180,
+          0
+        ]
       ],
       "startBinding": null,
       "endBinding": null
@@ -504,7 +528,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a15",
+      "index": "aF",
       "roundness": null,
       "seed": 5001001016,
       "version": 1,
@@ -516,7 +540,7 @@
       "locked": false,
       "text": "PK: product_id\nname\nprice",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -537,7 +561,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a16",
+      "index": "aG",
       "roundness": null,
       "seed": 5001001017,
       "version": 1,
@@ -548,8 +572,14 @@
       "link": null,
       "locked": false,
       "points": [
-        [0, 0],
-        [0, 80]
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          80
+        ]
       ],
       "startBinding": null,
       "endBinding": null
@@ -571,7 +601,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a17",
+      "index": "aH",
       "roundness": null,
       "seed": 5001001018,
       "version": 1,
@@ -583,7 +613,7 @@
       "locked": false,
       "text": "N",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -604,7 +634,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a18",
+      "index": "aI",
       "roundness": null,
       "seed": 5001001019,
       "version": 1,
@@ -616,7 +646,7 @@
       "locked": false,
       "text": "M",
       "fontSize": 16,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "left",
       "verticalAlign": "top"
     },
@@ -637,7 +667,7 @@
       "opacity": 100,
       "groupIds": [],
       "frameId": null,
-      "index": "a19",
+      "index": "aJ",
       "roundness": null,
       "seed": 5001001020,
       "version": 1,
@@ -649,7 +679,7 @@
       "locked": false,
       "text": "contains",
       "fontSize": 14,
-      "fontFamily": 1,
+      "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "top"
     }
