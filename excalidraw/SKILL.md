@@ -1,5 +1,5 @@
 ---
-name: excalidraw-diagram-generator
+name: excalidraw
 description: 'Generate .excalidraw diagrams from natural language. Use for flowcharts, relationship, mind map, architecture, data flow, swimlane, class, sequence, and ER diagrams, or any request to create an Excalidraw file.'
 ---
 
